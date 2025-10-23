@@ -1,0 +1,1 @@
+SigninLogs | where RiskLevel > 0 | summarize count() by UserPrincipalName, IPAddress

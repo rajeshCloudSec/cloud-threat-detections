@@ -1,0 +1,1 @@
+index=aws_cloudtrail eventName=PutUserPolicy OR eventName=AttachRolePolicy | table _time, userIdentity.arn, eventName, requestParameters
